@@ -1,18 +1,18 @@
 {
-  "latestVersion": "0.1.2",
-  "changelog": "Windows 和 Android 默认使用泊语公网 HTTPS 服务。\n打开泊语时自动通过 GitHub 检查更新。\n旧默认入口保存的登录状态经新入口验证后自动迁移。",
+  "latestVersion": "0.1.3",
+  "changelog": "已登录的用户打开 Windows 或 Android 客户端，或使用自有 API 聊天时，会更新最近活跃时间。\n管理后台新增今日活跃人数，按北京时间当天的账号去重。",
   "force": false,
   "minSupportedVersion": "0.1.0",
   "platforms": {
     "android": {
-      "url": "https://github.com/lingfeng1228/PoYu/releases/download/v0.1.2/Poyu-0.1.2-release.apk",
-      "sha256": "C9443A7D442DFA44A8449ED0CC18E7C54B5BCDBDD309CD0C4A1A271D96DA5314",
-      "backupUrl": "https://gitee.com/lingfeng1228/PoYu/releases/download/v0.1.2/Poyu-0.1.2-release.apk"
+      "url": "https://github.com/lingfeng1228/PoYu/releases/download/v0.1.3/Poyu-0.1.3-release.apk",
+      "sha256": "7EE04379B0FFFB04F35F466044C694E4DAEEC6B4C10D7DD9E124864D1FB5F3E2",
+      "backupUrl": "https://gitee.com/lingfeng1228/PoYu/releases/download/v0.1.3/Poyu-0.1.3-release.apk"
     },
     "windows": {
-      "url": "https://github.com/lingfeng1228/PoYu/releases/download/v0.1.2/Poyu-0.1.2-windows-x64.zip",
-      "sha256": "9F3A130DCB141F92F144128CE67B2ABF45A7D91A7CEFA79A362790E1948A2D4D",
-      "backupUrl": "https://gitee.com/lingfeng1228/PoYu/releases/download/v0.1.2/Poyu-0.1.2-windows-x64.zip"
+      "url": "https://github.com/lingfeng1228/PoYu/releases/download/v0.1.3/Poyu-0.1.3-windows-x64.zip",
+      "sha256": "8CB7556CF79436C0BD6CFF6F548A5466432FE41F0CDDA84EDFDF006CD44B2A2B",
+      "backupUrl": "https://gitee.com/lingfeng1228/PoYu/releases/download/v0.1.3/Poyu-0.1.3-windows-x64.zip"
     }
   }
 }
