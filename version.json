@@ -1,5 +1,5 @@
 {
-  "latestVersion": "0.1.3",
+  "latestVersion": "0.1.4",
   "changelog": "已登录的用户打开 Windows 或 Android 客户端，或使用自有 API 聊天时，会更新最近活跃时间。\n管理后台新增今日活跃人数，按北京时间当天的账号去重。",
   "force": false,
   "minSupportedVersion": "0.1.0",
