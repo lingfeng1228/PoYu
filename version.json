@@ -11,7 +11,7 @@
     },
     "windows": {
       "url": "https://github.com/lingfeng1228/PoYu/releases/download/v0.1.4/Poyu-0.1.4-windows-x64.zip",
-      "sha256": "CB83BE61DCDB98084015008669F082280EA2B3A6E398C2B4C5D3AECBC6D4D5C0 ",
+      "sha256": "CB83BE61DCDB98084015008669F082280EA2B3A6E398C2B4C5D3AECBC6D4D5C0",
       "backupUrl": "https://gitee.com/lingfeng1228/PoYu/releases/download/v0.1.4/Poyu-0.1.4-windows-x64.zip"
     }
   }
