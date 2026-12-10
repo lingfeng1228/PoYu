@@ -5,14 +5,14 @@
   "minSupportedVersion": "0.1.0",
   "platforms": {
     "android": {
-      "url": "https://github.com/lingfeng1228/PoYu/releases/download/v0.1.3/Poyu-0.1.3-release.apk",
-      "sha256": "7EE04379B0FFFB04F35F466044C694E4DAEEC6B4C10D7DD9E124864D1FB5F3E2",
-      "backupUrl": "https://gitee.com/lingfeng1228/PoYu/releases/download/v0.1.3/Poyu-0.1.3-release.apk"
+      "url": "https://github.com/lingfeng1228/PoYu/releases/download/v0.1.4/Poyu-0.1.4-release.apk",
+      "sha256": "242894E54FF1A5B8FB694B4E897E635A9CB206508FC4B8FDBAC7E860EC08BA12",
+      "backupUrl": "https://gitee.com/lingfeng1228/PoYu/releases/download/v0.1.4/Poyu-0.1.4-release.apk"
     },
     "windows": {
-      "url": "https://github.com/lingfeng1228/PoYu/releases/download/v0.1.3/Poyu-0.1.3-windows-x64.zip",
-      "sha256": "8CB7556CF79436C0BD6CFF6F548A5466432FE41F0CDDA84EDFDF006CD44B2A2B",
-      "backupUrl": "https://gitee.com/lingfeng1228/PoYu/releases/download/v0.1.3/Poyu-0.1.3-windows-x64.zip"
+      "url": "https://github.com/lingfeng1228/PoYu/releases/download/v0.1.4/Poyu-0.1.4-windows-x64.zip",
+      "sha256": "CB83BE61DCDB98084015008669F082280EA2B3A6E398C2B4C5D3AECBC6D4D5C0 ",
+      "backupUrl": "https://gitee.com/lingfeng1228/PoYu/releases/download/v0.1.4/Poyu-0.1.4-windows-x64.zip"
     }
   }
 }
